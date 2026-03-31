@@ -1,0 +1,16 @@
+* {box-sizing:border-box;}
+
+body {margin: 20px;
+font-family: Arial;}
+.campo {margin-bottom: 15px;}
+
+input, select, textarea 
+{width: 100%;
+padding: 10px; 
+border: 1px solid black;
+}
+
+.botao {
+padding: 10px;
+ border: 1px solid black;
+}
